@@ -1,0 +1,8 @@
+{
+  "/api/market-research/route": "app/api/market-research/route.js",
+  "/api/practice-trivia/route": "app/api/practice-trivia/route.js",
+  "/api/sports-data/route": "app/api/sports-data/route.js",
+  "/api/trivia/route": "app/api/trivia/route.js",
+  "/api/wagers/route": "app/api/wagers/route.js",
+  "/page": "app/page.js"
+}
